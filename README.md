@@ -17,6 +17,8 @@ Add your favorite snacks to the cart, manage cart items, view the total price, a
 - Calculate the total cart price
 - Remove items from the cart
 - Dynamic cart updates
+- **Automatically recalculate the total price when quantities change**
+- **Keep cart count synchronized with quantity updates**
 - Simple checkout flow
 - Order confirmation screen
 - Responsive dark glassmorphism UI
@@ -34,27 +36,30 @@ Add your favorite snacks to the cart, manage cart items, view the total price, a
 ---
 
 ## 🔄 How It Works
+
 ```text
 Browse Snacks
-      ↓
+     ↓
  Add to Cart
-      ↓
+     ↓
  Product Data
-      ↓
-   Cart Array
-      ↓
- Update Cart UI
-      ↓
+     ↓
+  Cart Array
+     ↓
+Update Quantities
+     ↓
+Update Cart UI
+     ↓
 Calculate Total
-      ↓
-   Checkout
-      ↓
+     ↓
+  Checkout
+     ↓
 Order Confirmed
 ```
 
 Each product is represented as an object containing its relevant information, which is then added to the cart array when the user clicks **Add to Cart**.
 
-The cart interface is dynamically updated whenever items are added or removed.
+The cart interface is dynamically updated whenever items are added, removed, or their quantities change.
 
 ---
 
@@ -72,7 +77,7 @@ productContainer.addEventListener("click", (e) => {
 });
 ```
 
-The cart count and total price are recalculated whenever the cart changes.
+The cart count and total price are recalculated whenever the cart changes, including quantity updates.
 
 ---
 
@@ -89,14 +94,17 @@ This project was built to practice working with:
 - User interactions
 - Dynamic DOM updates
 - Cart logic
+- Quantity management
 - Price calculations
 - Responsive UI design
 
 ---
 
 ## 🚀 Run Locally
+
 ```bash
 git clone https://github.com/suprio-dev/SnackCart-Mini-Shopping-Cart.git
+
 cd SnackCart-Mini-Shopping-Cart
 ```
 
